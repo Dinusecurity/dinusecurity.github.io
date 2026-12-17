@@ -22,7 +22,7 @@ const steps=[
   ['terminal','polriCTF-2026','github.com/Dinusecurity','Repo'],
   ['terminal','WMS-CTF','github.com/Dinusecurity','Repo']]},
  {n:'Konten edukasi',d:'Tips keamanan siber di feed kami.',a:['Buka Instagram','https://instagram.com/dinusec'],c:[
-  ['berita','Kenali DINUSEC','Profil komunitas','Feed'],
+  ['berita','Kenali Dinusec','Profil komunitas','Feed'],
   ['berita','Program kami','Program komunitas','Feed'],
   ['berita','Learn. Research. Secure.','Nilai kami','Feed']]},
  {n:'Tim kompetisi',d:'Bertanding di lomba keamanan siber.',a:['Lihat prestasi','#konten'],c:[
@@ -122,9 +122,9 @@ mq.addEventListener('change',setPin);addEventListener('resize',()=>{root.style.s
 const mark='assets/img/logo-horizontal-putih.webp';
 /* sumber: Instagram @dinusec */
 const cv=[
- {k:'Juara III',h:'Juara III lomba bug bounty BMKG',m:'HMKG ke-79, Agustus 2026\nBMKG, Jakarta',p:'Anggota DINUSEC meraih Juara III pada Lomba Cyber Security (Bug Bounty) yang diselenggarakan BMKG dalam rangka HMKG ke-79.'},
- {k:'Internasional',h:'Positive Hack Camp 2026',m:'Dua minggu\nMoskow, Rusia',p:'Anggota DINUSEC mengikuti kamp keamanan siber internasional dari Positive Technologies dan Positive Education: bug bounty, network attack, binary exploit, hingga attack-defense.'},
- {k:'SMT Program',h:'Onsite training di Korea',m:'Security Manpower Training\nKorea Selatan',p:'Anggota DINUSEC lolos SMT Program Indonesia, pelatihan keamanan siber yang didukung KISIA dan NSHC, dengan praktik langsung dan kunjungan perusahaan di Korea.'},
+ {k:'Juara III',h:'Juara III lomba bug bounty BMKG',m:'HMKG ke-79, Agustus 2026\nBMKG, Jakarta',p:'Anggota Dinusec meraih Juara III pada Lomba Cyber Security (Bug Bounty) yang diselenggarakan BMKG dalam rangka HMKG ke-79.'},
+ {k:'Internasional',h:'Positive Hack Camp 2026',m:'Dua minggu\nMoskow, Rusia',p:'Anggota Dinusec mengikuti kamp keamanan siber internasional dari Positive Technologies dan Positive Education: bug bounty, network attack, binary exploit, hingga attack-defense.'},
+ {k:'SMT Program',h:'Onsite training di Korea',m:'Security Manpower Training\nKorea Selatan',p:'Anggota Dinusec lolos SMT Program Indonesia, pelatihan keamanan siber yang didukung KISIA dan NSHC, dengan praktik langsung dan kunjungan perusahaan di Korea.'},
  {k:'Kolaborasi',h:'Sharing session',m:'11 Desember 2026\nMoment Coffee & Space, 20+ peserta',p:'Belajar bareng Semarang Cyber Security dan Jogja Cyber Security, membedah Bypassing Air-Gap Network using USB Rubber Ducky.'},
  {k:'Finalis nasional',h:'Finalis PORSIMAPTAR XXVI',m:'30 Oktober 2026\nAkpol, Semarang',p:'Terpilih sebagai salah satu tim finalis nasional cabang Cyber Security Competition pada PORSIMAPTAR XXVI yang diselenggarakan Akademi Kepolisian.'},
  {k:'Finalis nasional',h:'Tim DOSCOM Zero Day Scholars',m:'GEMASTIK XIX, 10-13 Oktober 2026\nBINUS University',p:'Melangkah ke babak final GEMASTIK XIX kategori Keamanan Siber, bersaing dengan tim terbaik dari perguruan tinggi di seluruh Indonesia.'},

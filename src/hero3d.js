@@ -1,4 +1,4 @@
-// Logo DINUSEC 3D di hero + ikon Learn, Research, Secure per tahap carousel.
+// Logo Dinusec 3D di hero + ikon Learn, Research, Secure per tahap carousel.
 import {
   WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, ExtrudeGeometry, Shape, Path,
   MeshStandardMaterial, MeshBasicMaterial, CylinderGeometry, SphereGeometry,
